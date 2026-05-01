@@ -1,0 +1,22 @@
+{
+  "name": "flora",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:web": "npm run dev:turbo -w @flora/web",
+    "dev:vue": "npm run dev -w @flora/web-vue",
+    "dev:api": "npm run start:dev -w @flora/api",
+    "build": "npm run build -w @flora/web && npm run build -w @flora/api",
+    "build:vue": "npm run build -w @flora/web-vue",
+    "lint": "npm run lint -w @flora/web && npm run lint -w @flora/api",
+    "format": "npm run format -w @flora/api"
+  },
+  "overrides": {
+    "@nestjs/config": {
+      "lodash": "4.17.23"
+    }
+  }
+}

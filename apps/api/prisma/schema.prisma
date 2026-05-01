@@ -1,0 +1,266 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum OrderStatus {
+  PENDING
+  CONFIRMED
+  FULFILLING
+  SHIPPED
+  DELIVERED
+  CANCELED
+}
+
+enum CustomRequestStatus {
+  NEW
+  REVIEWING
+  QUOTED
+  ACCEPTED
+  DECLINED
+  CONVERTED
+}
+
+enum DeliveryType {
+  HOME
+  BUREAU
+}
+
+enum AdminRole {
+  ADMIN
+  STAFF
+}
+
+enum PageStatus {
+  DRAFT
+  PUBLISHED
+}
+
+model AdminUser {
+  id           String         @id @default(cuid())
+  email        String         @unique
+  passwordHash String
+  role         AdminRole      @default(ADMIN)
+  isActive     Boolean        @default(true)
+  twoFactorEnabled Boolean    @default(false)
+  twoFactorSecret String?
+  failedLoginAttempts Int     @default(0)
+  lockedUntil  DateTime?
+  createdAt    DateTime       @default(now())
+  updatedAt    DateTime       @updatedAt
+  refreshTokens RefreshToken[]
+  auditLogs    AuditLog[]
+}
+
+model RefreshToken {
+  id         String    @id @default(cuid())
+  tokenHash  String
+  expiresAt  DateTime
+  revokedAt  DateTime?
+  createdAt  DateTime  @default(now())
+  admin      AdminUser @relation(fields: [adminId], references: [id], onDelete: Cascade)
+  adminId    String
+
+  @@index([adminId])
+}
+
+model AuditLog {
+  id        String    @id @default(cuid())
+  action    String
+  entity    String?
+  entityId  String?
+  metadata  Json?
+  ipAddress String?
+  userAgent String?
+  createdAt DateTime  @default(now())
+  admin     AdminUser? @relation(fields: [adminId], references: [id])
+  adminId   String?
+
+  @@index([adminId])
+}
+
+model Category {
+  id          String    @id @default(cuid())
+  slug        String    @unique
+  name        Json
+  description Json?
+  colorPalette Json?
+  finishing   Json?
+  deliveryNote String?
+  namePlain   String
+  isActive    Boolean   @default(true)
+  sortOrder   Int       @default(0)
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+  products    Product[]
+
+  @@index([namePlain])
+}
+
+model Product {
+  id          String         @id @default(cuid())
+  slug        String         @unique
+  name        Json
+  description Json?
+  colorPalette Json?
+  finishing   Json?
+  deliveryNote String?
+  namePlain   String
+  priceCents  Int
+  currency    String         @default("DZD")
+  isPublished Boolean        @default(true)
+  isAvailable Boolean        @default(true)
+  stock       Int            @default(0)
+  category    Category?      @relation(fields: [categoryId], references: [id])
+  categoryId  String?
+  images      ProductImage[]
+  tags        ProductTag[]
+  orderItems  OrderItem[]
+  createdAt   DateTime       @default(now())
+  updatedAt   DateTime       @updatedAt
+
+  @@index([namePlain])
+  @@index([categoryId])
+}
+
+model ProductImage {
+  id         String   @id @default(cuid())
+  key        String
+  alt        String?
+  position   Int      @default(0)
+  isPrimary  Boolean  @default(false)
+  createdAt  DateTime @default(now())
+  product    Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+  productId  String
+
+  @@index([productId])
+}
+
+model Tag {
+  id        String       @id @default(cuid())
+  slug      String       @unique
+  name      String
+  namePlain String
+  createdAt DateTime     @default(now())
+  products  ProductTag[]
+
+  @@index([namePlain])
+}
+
+model ProductTag {
+  id        String   @id @default(cuid())
+  product   Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+  productId String
+  tag       Tag      @relation(fields: [tagId], references: [id], onDelete: Cascade)
+  tagId     String
+
+  @@unique([productId, tagId])
+  @@index([tagId])
+}
+
+model Order {
+  id           String      @id @default(cuid())
+  orderNumber  String      @unique
+  status       OrderStatus @default(PENDING)
+  deliveryType DeliveryType @default(HOME)
+  customerName String
+  phone        String
+  address      String?
+  bureauName   String?
+  wilaya       String
+  city         String?
+  note         String?
+  ipAddress    String?
+  currency     String      @default("DZD")
+  subtotalCents Int
+  shippingFeeCents Int
+  totalCents   Int
+  zrTrackingRef String?
+  adminNotes   String?
+  isSuspicious Boolean     @default(false)
+  createdAt    DateTime    @default(now())
+  updatedAt    DateTime    @updatedAt
+  items        OrderItem[]
+  customRequest CustomRequest? @relation("CustomRequestToOrder")
+
+  @@index([status])
+}
+
+model OrderItem {
+  id          String   @id @default(cuid())
+  order       Order    @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  orderId     String
+  product     Product? @relation(fields: [productId], references: [id])
+  productId   String?
+  productName String
+  unitPrice   Int
+  quantity    Int
+  createdAt   DateTime @default(now())
+
+  @@index([orderId])
+}
+
+model CustomRequest {
+  id           String              @id @default(cuid())
+  status       CustomRequestStatus @default(NEW)
+  customerName String
+  phone        String
+  deliveryType DeliveryType        @default(HOME)
+  bureauName   String?
+  occasion     String?
+  colors       String?
+  budgetMin    Int?
+  budgetMax    Int?
+  neededByDate DateTime?
+  description  String?
+  address      String?
+  wilaya       String?
+  city         String?
+  adminNotes   String?
+  createdAt    DateTime            @default(now())
+  updatedAt    DateTime            @updatedAt
+  images       CustomRequestImage[]
+  convertedOrder Order?            @relation("CustomRequestToOrder", fields: [convertedOrderId], references: [id])
+  convertedOrderId String?         @unique
+
+  @@index([status])
+}
+
+model CustomRequestImage {
+  id        String   @id @default(cuid())
+  key       String
+  createdAt DateTime @default(now())
+  request   CustomRequest @relation(fields: [requestId], references: [id], onDelete: Cascade)
+  requestId String
+
+  @@index([requestId])
+}
+
+model Page {
+  id        String     @id @default(cuid())
+  slug      String     @unique
+  title     Json
+  content   Json
+  status    PageStatus @default(DRAFT)
+  createdAt DateTime   @default(now())
+  updatedAt DateTime   @updatedAt
+}
+
+model Settings {
+  id                 String  @id @default(cuid())
+  defaultShippingFee Int     @default(0)
+  defaultShippingFeeBureau Int @default(0)
+  shippingFees       Json?
+  shippingFeesBureau Json?
+  contactEmail       String?
+  contactPhone       String?
+  whatsapp           String?
+  socials            Json?
+  codEnabled         Boolean @default(true)
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+}

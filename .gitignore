@@ -1,0 +1,15 @@
+﻿node_modules
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*.swo
+apps/**/dist
+apps/**/.next
+apps/**/.turbo
+coverage
+uploads
+apps/**/uploads

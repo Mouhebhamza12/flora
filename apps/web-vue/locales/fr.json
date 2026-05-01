@@ -1,0 +1,104 @@
+{
+    "HomePage": {
+        "est": "EST. 2024",
+        "headline_prefix": "Où chaque fleur",
+        "headline_accent": "raconte",
+        "headline_suffix": "votre histoire",
+        "description": "Nous croyons que les fleurs sont plus qu'une décoration, elles sont l'âme de votre célébration. Chaque arrangement est soigneusement conçu pour refléter votre vision, votre amour et les moments qui comptent le plus.",
+        "sub_description": "Des cérémonies intimes aux grandes réceptions, nous créons des compositions florales personnelles, intemporelles et indéniablement vôtres.",
+        "cta_shop": "Explorer les Bouquets",
+        "cta_custom": "Demander un Design Personnalisé",
+        "nav_story": "Notre Histoire",
+        "nav_process": "Le Processus",
+        "nav_contact": "Nous Contacter"
+    },
+    "About": {
+        "section_title": "Notre Histoire",
+        "headline": "Tisser des souvenirs dans",
+        "headline_accent": "des floraux patrimoniaux",
+        "section1_title": "Une présence tranquille.",
+        "section1_text": "Les fleurs ont toujours été notre façon d'exprimer ce que les mots ne peuvent parfois pas. Elles appartiennent à la vie quotidienne autant qu'aux moments significatifs. Dans cette image, les fleurs ne sont pas arrangées pour impressionner, mais portées naturellement, comme quelque chose avec lequel on vit. C'est là que commence notre histoire, dans la conviction que la beauté devrait sembler sans effort, présente et profondément humaine.",
+        "section2_title": "Fait avec soin.",
+        "section2_text": "Une grande partie de ce que nous faisons se passe dans des moments comme celui-ci, lentement et avec soin. Créer quelque chose de significatif nécessite du temps, de l'écoute et une volonté d'ajuster jusqu'à ce que cela soit juste. Nos pièces personnalisées sont façonnées par ce même processus. Chacune commence par une idée et grandit à travers des choix réfléchis, guidés par le sentiment plutôt que par des règles. Ce qui compte le plus, c'est que le résultat final soit personnel, sincère et fidèle à la personne pour qui il a été créé.",
+        "section3_title": "Beauté durable.",
+        "section3_text": "Les fleurs ont toujours eu une place dans les maisons, tissées dans les routines quotidiennes et les coins tranquilles. Cette image reflète notre conviction que la beauté devrait rester, ne pas disparaître après quelques jours. Les fleurs artificielles permettent à ces moments de durer, devenant partie d'un espace au fil du temps. Notre espoir est que ce que nous créons s'installe doucement dans votre maison, apportant chaleur, douceur et un sentiment de calme qui grandit plus il reste longtemps."
+    },
+    "Offerings": {
+        "section_title": "Offres",
+        "headline": "Apportez la beauté chez vous.",
+        "description": "Choisissez parmi nos designs soignés, ou commandez une pièce qui raconte votre propre histoire. Les deux sont créés avec la même patience et le même soin.",
+        "curated_title": "Collection Soignée",
+        "curated_subtitle": "Prêt à expédier · Intemporel",
+        "curated_cta": "Explorer",
+        "custom_title": "Création Sur Mesure",
+        "custom_subtitle": "Unique pour vous · Personnel",
+        "custom_cta": "Commencer Personnalisé"
+    },
+    "BestSellers": {
+        "section_title": "Favoris",
+        "headline": "Nos meilleures ventes.",
+        "view_details": "Voir les Détails",
+        "view_all": "Voir toute la collection"
+    },
+    "FollowUs": {
+        "section_title": "Communauté",
+        "headline": "Suivez-nous {'@ra._moda'}",
+        "description": "Rejoignez notre communauté pour de l'inspiration quotidienne, des coulisses et un aperçu de nos dernières créations. Nous adorons voir nos fleurs dans votre maison.",
+        "cta": "Suivre sur Instagram"
+    },
+    "Shop": {
+        "nav_home": "Accueil",
+        "nav_bouquets": "Bouquets",
+        "section_title": "Bouquets prêts à l'emploi",
+        "headline": "Choisissez votre bouquet.",
+        "description": "Choisissez un design, soumettez vos coordonnées et nous vous contacterons pour confirmer la disponibilité et la livraison.",
+        "prefer_custom": "Vous préférez quelque chose de personnalisé ?",
+        "request": "Demander",
+        "view_details": "Voir les Détails"
+    },
+    "Custom": {
+        "nav_home": "Accueil",
+        "nav_custom": "Personnalisé",
+        "section_title": "Formulaire de commande personnalisée",
+        "headline": "Créons votre bouquet.",
+        "description": "Partagez votre inspiration et vos coordonnées de livraison. Nous vous contacterons pour confirmer le design final, le prix et le timing."
+    },
+    "ProductDetail": {
+        "nav_home": "Accueil",
+        "nav_shop": "Boutique",
+        "request_bouquet": "Demander le Bouquet",
+        "custom_order": "Commande Personnalisée",
+        "delivery_payment": "Livraison et Paiement",
+        "delivery_info": "Paiement à la livraison disponible.",
+        "in_stock": "En Stock",
+        "out_of_stock": "Rupture de Stock",
+        "color_palette": "Palette de Couleurs",
+        "finishing": "Finition",
+        "delivery": "Livraison",
+        "discover_more": "Découvrir Plus",
+        "you_might_love": "Vous pourriez aussi aimer",
+        "product_not_found": "Produit non trouvé",
+        "return_to_shop": "Retour à la boutique"
+    },
+    "Navigation": {
+        "about": "À propos",
+        "bouquets": "Bouquets",
+        "custom": "Personnalisé",
+        "contact": "Contact"
+    },
+    "Footer": {
+        "tagline": "Créer une beauté éternelle avec des bouquets artificiels prêts à l'emploi et personnalisés pour vos moments les plus précieux.",
+        "explore": "Explorer",
+        "shop_bouquets": "Acheter des Bouquets",
+        "custom_order": "Commande Personnalisée",
+        "about_us": "À Propos",
+        "contact": "Contact",
+        "location": "Alger, Algérie",
+        "copyright": "Flora. Tous droits réservés.",
+        "terms": "Conditions",
+        "privacy": "Confidentialité"
+    },
+    "Common": {
+        "loading": "Chargement..."
+    }
+}

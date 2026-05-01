@@ -1,0 +1,104 @@
+{
+    "HomePage": {
+        "est": "EST. 2024",
+        "headline_prefix": "Where every bloom",
+        "headline_accent": "tells",
+        "headline_suffix": "your story",
+        "description": "We believe flowers are more than decoration, they're the soul of your celebration. Each arrangement is thoughtfully designed to reflect your vision, your love, and the moments that matter most.",
+        "sub_description": "From intimate ceremonies to grand receptions, we craft florals that feel personal, timeless, and unmistakably you.",
+        "cta_shop": "Explore Bouquets",
+        "cta_custom": "Request Custom Design",
+        "nav_story": "Our Story",
+        "nav_process": "The Process",
+        "nav_contact": "Get in Touch"
+    },
+    "About": {
+        "section_title": "Our Story",
+        "headline": "Weaving memories into",
+        "headline_accent": "heirloom florals",
+        "section1_title": "A quiet presence.",
+        "section1_text": "Flowers have always been our way of expressing what words sometimes cannot. They belong to everyday life just as much as they belong to moments of meaning. In this image, flowers are not arranged to impress, but carried naturally, as something lived with. This is where our story begins, in the belief that beauty should feel effortless, present, and deeply human.",
+        "section2_title": "Made with care.",
+        "section2_text": "Much of what we do happens in moments like this, slowly and with care. Creating something meaningful requires time, listening, and a willingness to adjust until it feels right. Our custom pieces are shaped through this same process. Each one begins with an idea and grows through thoughtful choices, guided by feeling rather than rules. What matters most is that the final result feels personal, sincere, and true to the person it was made for.",
+        "section3_title": "Lasting beauty.",
+        "section3_text": "Flowers have always had a place inside homes, woven into daily routines and quiet corners. This image reflects our belief that beauty should remain, not disappear after a few days. Artificial flowers allow these moments to last, becoming part of a space over time. Our hope is that what we create settles gently into your home, bringing warmth, softness, and a sense of calm that grows the longer it stays."
+    },
+    "Offerings": {
+        "section_title": "Offerings",
+        "headline": "Bring beauty home.",
+        "description": "Select from our curated designs, or commission a piece that tells your own story. Both are crafted with the same patience and care.",
+        "curated_title": "Curated Collection",
+        "curated_subtitle": "Ready to ship · Timeless",
+        "curated_cta": "Explore",
+        "custom_title": "Bespoke Creation",
+        "custom_subtitle": "Unique to you · Personal",
+        "custom_cta": "Start Custom"
+    },
+    "BestSellers": {
+        "section_title": "Favorites",
+        "headline": "Our best sellers.",
+        "view_details": "View Details",
+        "view_all": "View all collection"
+    },
+    "FollowUs": {
+        "section_title": "Community",
+        "headline": "Follow us @ra._moda",
+        "description": "Join our community for daily inspiration, behind the scenes, and a look at our latest creations. We love seeing our blooms in your home.",
+        "cta": "Follow on Instagram"
+    },
+    "Shop": {
+        "nav_home": "Home",
+        "nav_bouquets": "Bouquets",
+        "section_title": "Pre-made bouquets",
+        "headline": "Choose your bouquet.",
+        "description": "Pick one design, submit your details, and we'll contact you to confirm availability and delivery.",
+        "prefer_custom": "Prefer something custom?",
+        "request": "Request",
+        "view_details": "View Details"
+    },
+    "Custom": {
+        "nav_home": "Home",
+        "nav_custom": "Custom",
+        "section_title": "Custom order form",
+        "headline": "Let's design your bouquet.",
+        "description": "Share your inspiration and delivery details. We'll contact you to confirm the final design, price, and timing."
+    },
+    "ProductDetail": {
+        "nav_home": "Home",
+        "nav_shop": "Shop",
+        "request_bouquet": "Request Bouquet",
+        "custom_order": "Custom Order",
+        "delivery_payment": "Delivery & Payment",
+        "delivery_info": "Cash on delivery available.",
+        "in_stock": "In Stock",
+        "out_of_stock": "Out of Stock",
+        "color_palette": "Color Palette",
+        "finishing": "Finishing",
+        "delivery": "Delivery",
+        "discover_more": "Discover More",
+        "you_might_love": "You might also love",
+        "product_not_found": "Product not found",
+        "return_to_shop": "Return to shop"
+    },
+    "Navigation": {
+        "about": "About",
+        "bouquets": "Bouquets",
+        "custom": "Custom",
+        "contact": "Contact"
+    },
+    "Footer": {
+        "tagline": "Crafting eternal beauty with ready-made and custom artificial bouquets for your most precious moments.",
+        "explore": "Explore",
+        "shop_bouquets": "Shop Bouquets",
+        "custom_order": "Custom Order",
+        "about_us": "About Us",
+        "contact": "Contact",
+        "location": "Algiers, Algeria",
+        "copyright": "Flora. All rights reserved.",
+        "terms": "Terms",
+        "privacy": "Privacy"
+    },
+    "Common": {
+        "loading": "Loading..."
+    }
+}
